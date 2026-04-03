@@ -1,0 +1,10 @@
+streamlit
+pandas
+openai
+chromadb
+ragas
+langchain-openai
+sacrebleu
+rouge_score
+rapidfuzz
+pysqlite3-binary; platform_system=="Linux"
